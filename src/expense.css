@@ -1,0 +1,130 @@
+  
+ body{
+    background-image : url('./assets/img6.avif');
+    background-size: cover;
+    
+    
+     
+ }
+ .delete {
+    border : 2px solid grey;
+    font-size : 15px;
+    font-weight : bold;
+    background-color :rgb(139, 139, 135);
+    color : black;
+    border-radius : 5px;
+    padding : 5px;
+    margin-left : 10px;
+    cursor : pointer;
+ }
+ .edit{
+    border : 2px solid grey;
+    font-size : 15px;
+    font-weight : bold;
+    background-color :rgb(139, 139, 135);
+    color : black;
+    border-radius : 5px;
+    padding : 5px;
+    margin-left : 10px;
+    cursor : pointer;
+ }
+ .add{
+    border : 2px solid grey;
+    font-size : 15px;
+    font-weight : bold;
+    background-color :rgb(139, 139, 135);
+    color : black;
+    border-radius : 5px;
+    padding : 5px;
+    cursor : pointer;
+    max-width: 50px;
+    
+ }
+ .title {
+     
+    border : 2px solid grey;
+   
+    font-weight : bold;
+     
+    color : rgb(228, 220, 220);
+    border-radius : 5px;
+    padding : 5px;
+    margin-left : 10px;
+     
+ }
+ .category {
+    border : 2px solid grey;
+   
+    font-weight : bold;
+     
+    color :rgb(228, 220, 220);
+    border-radius : 5px;
+    padding : 5px;
+    margin-left : 10px;
+     
+ }
+ .amount {
+    border : 2px solid grey;
+   
+    font-weight : bold;
+     
+    color : rgb(228, 220, 220);
+    border-radius : 5px;
+    padding : 5px;
+    margin-left : 10px;
+     
+ }
+ .input {
+    display : flex;
+    flex-direction : row;
+    gap : 20px;
+    justify-content : center;
+    align-items : center;
+    margin : 20px;
+ }
+ .heading {
+    font-size :50px;
+    font-weight : bold;
+    text-align : center;
+    margin : 20px;
+    color : rgb(120, 120, 222);
+ }
+ .expense-list {
+    gap : 20px;
+    display : flex;
+    flex-direction : column;
+    justify-content: center;
+    align-items: center;
+
+ }
+ .dashboard {
+    display : flex;
+    flex-direction : row;
+    justify-content : center;
+    align-items : center;
+    gap : 400px;
+ }
+ .total-expense{
+    border : 2px solid rgb(31, 29, 29);
+    font-size : 20px;
+    max-width : 500px;
+    padding : 10px;
+    font-weight : bold;
+    color:rgb(107, 47, 59);
+    background-color : rgb(119, 189, 214);
+ }
+ .transaction-count{
+    border : 2px solid rgb(31, 29, 29);
+    font-size : 20px;
+    max-width : 500px;
+    padding : 10px;
+    font-weight : bold;
+    color:rgb(127, 51, 66);
+    background-color : rgb(119, 155, 119);
+ }
+ .heading1 {
+    color : rgb(167, 144, 100);
+    margin-top : 200px;
+ }
+
+ 
