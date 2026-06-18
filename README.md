@@ -18,6 +18,9 @@ A simple and responsive Expense Tracker application built with React.js that hel
 - CSS3
 
 ## 📷 Preview
+
+<img width="1892" height="837" alt="image" src="https://github.com/user-attachments/assets/6cb6f500-d2b6-41de-9a5f-36102253af4e" />
+
  
 
  
